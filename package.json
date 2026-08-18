@@ -1,0 +1,13 @@
+{
+  "name": "o1launch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "o1 Launchpad → Telegram launch watcher (Robinhood Chain / Base)",
+  "main": "watcher.js",
+  "scripts": {
+    "start": "node watcher.js",
+    "test": "node test.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

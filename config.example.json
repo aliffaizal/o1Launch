@@ -1,0 +1,30 @@
+{
+  "apiBase": "https://api.launch.o1.exchange/v1",
+  "apiKey": "o1_launch_XXXXXXXX_YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY",
+
+  "chainId": 4663,
+  "market": "all",
+  "pageLimit": 50,
+  "pollSeconds": 10,
+
+  "telegramBotToken": "PUT_YOUR_BOT_TOKEN_HERE",
+  "telegramChatId": "PUT_YOUR_CHAT_ID_HERE",
+  "adminChatIds": [],
+  "welcomeMessage": "",
+
+  "twitterToken": "",
+  "twitterBase": "https://ai.6551.io",
+
+  "stateFile": "./watcher-state.json",
+  "walletAgeDays": 60,
+
+  "fetchSocials": false,
+  "requireSocials": false,
+  "maxLaunchesPerWallet": 1,
+  "minKolFollowers": 0,
+  "minLiquidityUsd": 0,
+
+  "gmgnRef": "",
+  "gmgnChain": "",
+  "refCode": ""
+}
